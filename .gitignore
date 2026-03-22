@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated output (runtime artifacts)
+cease_desist.db
+archive.csv
+audit.log
+
+# OS
+.DS_Store
+Thumbs.db
